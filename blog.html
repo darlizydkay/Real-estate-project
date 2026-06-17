@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Insights | Designs and Shelter Ltd</title>
+    <meta name="description" content="Explore our architecture blog featuring design trends, project case studies, and sustainability innovations.">
+    
+    <!-- Preload -->
+    <link rel="preload" href="main.css" as="style">
+    <link rel="preload" href="main.js" as="script">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="blog.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Header (Same as homepage) -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="../index.html" class="logo">
+                    <img src="logo.jpeg" alt="Designs and Shelter Ltd" width="220" height="60">
+                </a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../projects.html">Projects</a></li>
+                        <li><a href="../blog.html" class="active">Blog</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-icon"></span>
+                    </button>
+                    <button class="menu-toggle" aria-label="Toggle mobile menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Design Insights</h1>
+                <p>Expert perspectives on architecture, sustainability, and innovative design solutions</p>
+                <div class="hero-search">
+                    <input type="text" placeholder="Search articles..." id="blog-search">
+                    <button aria-label="Search">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 0 0 1.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 0 0-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 0 0 5.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <main class="blog-container">
+        <div class="container">
+            <div class="blog-sidebar">
+                <!-- Categories -->
+                <div class="sidebar-widget">
+                    <h3>Categories</h3>
+                    <ul class="category-list">
+                        <li><a href="#" data-category="all" class="active">All Articles</a></li>
+                        <li><a href="#" data-category="trends">Design Trends</a></li>
+                        <li><a href="#" data-category="projects">Project Spotlights</a></li>
+                        <li><a href="#" data-category="sustainability">Sustainability</a></li>
+                        <li><a href="#" data-category="materials">Materials Innovation</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Popular Posts -->
+                <div class="sidebar-widget">
+                    <h3>Popular Reads</h3>
+                    <div class="popular-post">
+                        <a href="biophilic-design.html">
+                            <img src="../assets/images/blog/biophilic-thumb.jpg" alt="Biophilic Design" loading="lazy">
+                            <h4>Biophilic Design Principles</h4>
+                            <span class="post-date">Sep 12, 2023</span>
+                        </a>
+                    </div>
+                    <div class="popular-post">
+                        <a href="adaptive-reuse.html">
+                            <img src="../assets/images/blog/adaptive-thumb.jpg" alt="Adaptive Reuse" loading="lazy">
+                            <h4>Adaptive Reuse Case Studies</h4>
+                            <span class="post-date">Aug 28, 2023</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="blog-main">
+                <!-- Featured Post -->
+                <article class="blog-post featured" data-category="trends">
+                    <div class="post-image">
+                        <img src="../assets/images/blog/featured-post.jpg" alt="2024 Design Trends" loading="eager">
+                        <span class="post-badge">Featured</span>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Trends</span>
+                            <time datetime="2023-11-05">November 5, 2023</time>
+                        </div>
+                        <h2><a href="2024-design-trends.html">Emerging Architectural Trends to Watch in 2024</a></h2>
+                        <p class="excerpt">From AI-assisted design to regenerative architecture, discover the key trends that will shape the built environment in the coming year. Our lead designers analyze the most impactful movements.</p>
+                        <div class="post-footer">
+                            <a href="2024-design-trends.html" class="read-more">Continue Reading</a>
+                            <span class="read-time">8 min read</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Regular Posts Grid -->
+                <div class="posts-grid">
+                    <!-- Post 1 -->
+                    <article class="blog-post" data-category="sustainability">
+                        <div class="post-image">
+                            <img src="../assets/images/blog/sustainable-materials.jpg" alt="Sustainable Materials" loading="lazy">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Sustainability</span>
+                                <time datetime="2023-10-22">October 22, 2023</time>
+                            </div>
+                            <h3><a href="sustainable-materials.html">Innovative Sustainable Materials for Modern Construction</a></h3>
+                            <p class="excerpt">Exploring groundbreaking materials from mycelium insulation to carbon-negative concrete that are revolutionizing green building.</p>
+                            <div class="post-footer">
+                                <a href="sustainable-materials.html" class="read-more">Read More</a>
+                                <span class="read-time">6 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Post 2 -->
+                    <article class="blog-post" data-category="projects">
+                        <div class="post-image">
+                            <img src="../assets/images/blog/urban-design.jpg" alt="Urban Design" loading="lazy">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Projects</span>
+                                <time datetime="2023-10-15">October 15, 2023</time>
+                            </div>
+                            <h3><a href="urban-regeneration.html">Case Study: Wuye District Urban Regeneration Project</a></h3>
+                            <p class="excerpt">How our team transformed a neglected urban area into a vibrant mixed-use community while preserving historical character.</p>
+                            <div class="post-footer">
+                                <a href="urban-regeneration.html" class="read-more">Read More</a>
+                                <span class="read-time">10 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- More posts... -->
+                </div>
+                
+                <!-- Pagination -->
+                <div class="pagination">
+                    <a href="#" class="prev disabled">← Previous</a>
+                    <a href="#" class="page active">1</a>
+                    <a href="#" class="page">2</a>
+                    <a href="#" class="page">3</a>
+                    <a href="#" class="next">Next →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="newsletter-content">
+                    <h2>Stay Informed</h2>
+                    <p>Subscribe to receive monthly insights, project updates, and exclusive content.</p>
+                    <form id="newsletter-form" class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" id="newsletter-email" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                        <div class="form-disclaimer">
+                            <input type="checkbox" id="newsletter-consent" required>
+                            <label for="newsletter-consent">I agree to receive emails from Designs and Shelter Ltd</label>
+                        </div>
+                    </form>
+                </div>
+                <div class="newsletter-image">
+                    <img src="../assets/images/newsletter-illustration.svg" alt="Subscribe to our newsletter" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as homepage) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../assets/images/logo-white.svg" alt="Designs and Shelter Ltd" class="footer-logo" width="220" height="60">
+                    <p>Innovating spaces since 2010. We create architecture that inspires and endures.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../projects.html">Projects</a></li>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt"></i> 24 Design Avenue, Wuye District, Abuja</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+2348123456789">+234 812 345 6789</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:info@designandshelter.com">info@designandshelter.com</a></p>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Designs and Shelter Ltd. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="../privacy.html">Privacy Policy</a>
+                    <a href="../terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="blog.js"></script>
+</body>
+</html>

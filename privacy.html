@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Designs and Shelter Ltd</title>
+    <meta name="description" content="Learn how we collect, use, and protect your personal information at Designs and Shelter Ltd.">
+    
+    <!-- Preload -->
+    <link rel="preload" href="main.css" as="style">
+    <link rel="preload" href="main.js" as="script">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="../css/legal.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Header (Same as homepage) -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="../index.html" class="logo">
+                    <img src="logo.jpeg" alt="Designs and Shelter Ltd" width="220" height="60">
+                </a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../projects.html">Projects</a></li>
+                        <li><a href="../blog/html.">Blog</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-icon"></span>
+                    </button>
+                    <button class="menu-toggle" aria-label="Toggle mobile menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Legal Hero -->
+    <section class="legal-hero">
+        <div class="container">
+            <h1>Privacy Policy</h1>
+            <p>Last updated: <span id="current-date"></span></p>
+        </div>
+    </section>
+
+    <!-- Legal Content -->
+    <main class="legal-container">
+        <div class="container">
+            <article class="legal-content">
+                <section>
+                    <h2>1. Introduction</h2>
+                    <p>Designs and Shelter Ltd ("we", "our", or "us") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your personal information when you visit our website or use our services.</p>
+                </section>
+
+                <section>
+                    <h2>2. Information We Collect</h2>
+                    <p>We may collect the following types of information:</p>
+                    <ul>
+                        <li><strong>Personal Information:</strong> Name, email, phone number when you contact us or subscribe to our newsletter</li>
+                        <li><strong>Technical Data:</strong> IP address, browser type, device information through cookies and analytics</li>
+                        <li><strong>Usage Data:</strong> Pages visited, time spent on site, navigation paths</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>3. How We Use Your Information</h2>
+                    <p>Your information helps us to:</p>
+                    <ul>
+                        <li>Provide and improve our services</li>
+                        <li>Respond to inquiries and requests</li>
+                        <li>Send periodic emails (you can unsubscribe anytime)</li>
+                        <li>Analyze website usage for optimization</li>
+                        <li>Comply with legal obligations</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>4. Data Protection</h2>
+                    <p>We implement appropriate security measures including:</p>
+                    <ul>
+                        <li>SSL encryption for data transmission</li>
+                        <li>Regular security audits</li>
+                        <li>Limited access to personal data</li>
+                    </ul>
+                    <p>However, no internet transmission is 100% secure. We cannot guarantee absolute security.</p>
+                </section>
+
+                <section>
+                    <h2>5. Third-Party Services</h2>
+                    <p>We may use trusted third parties that have their own privacy policies:</p>
+                    <ul>
+                        <li>Google Analytics for website traffic analysis</li>
+                        <li>Mailchimp for email marketing (if applicable)</li>
+                        <li>Payment processors for transactions (if applicable)</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>6. Your Rights</h2>
+                    <p>You have the right to:</p>
+                    <ul>
+                        <li>Request access to your personal data</li>
+                        <li>Request correction of inaccurate data</li>
+                        <li>Request deletion of your data</li>
+                        <li>Opt-out of marketing communications</li>
+                        <li>Withdraw consent where applicable</li>
+                    </ul>
+                    <p>Contact us at <a href="mailto:privacy@designandshelter.com">privacy@designandshelter.com</a> to exercise these rights.</p>
+                </section>
+
+                <section>
+                    <h2>7. Changes to This Policy</h2>
+                    <p>We may update this policy periodically. The updated version will be posted on this page with a revised "Last updated" date.</p>
+                </section>
+
+                <section>
+                    <h2>8. Contact Us</h2>
+                    <p>For privacy-related inquiries:</p>
+                    <address>
+                        <strong>Designs and Shelter Ltd</strong><br>
+                        Attn: Data Protection Officer<br>
+                        24 Design Avenue, Wuye District, Abuja<br>
+                        <a href="mailto:privacy@designandshelter.com">privacy@designandshelter.com</a><br>
+                        <a href="tel:+2348123456789">+234 812 345 6789</a>
+                    </address>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer (Same as homepage) -->
+    <footer class="footer">
+        <!-- Same footer content -->
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script>
+        // Set current date
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('en-US', {
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric'
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('.legal-content a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

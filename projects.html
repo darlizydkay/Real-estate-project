@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Residential Projects | Designs and Shelter Ltd</title>
+  <meta name="description" content="Explore our luxury residential projects across Nigeria">
+  
+  <!-- Preload CSS -->
+  <link rel="preload" href="main.css" as="style">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="projects.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="../assets/images/favicon.ico">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="../index.html" class="logo">
+          <img src="logo.jpeg" alt="Designs and Shelter Ltd" width="220" height="60">
+        </a>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About Us</a></li>
+            <li><a href="../services.html">Services</a></li>
+            <li><a href="../blog.html">Blog</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" aria-label="Toggle dark mode">
+            <span class="theme-icon"></span>
+          </button>
+          <button class="menu-toggle" aria-label="Toggle mobile menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Project Hero -->
+  <section class="project-hero residential">
+    <div class="container">
+      <h1>Luxury Residential Projects</h1>
+      <p>Where innovation meets comfort in Nigeria's finest homes</p>
+    </div>
+  </section>
+
+  <!-- Project Filters -->
+  <section class="project-filters">
+    <div class="container">
+      <div class="filter-buttons">
+        <button class="active" data-filter="all">All Projects</button>
+        <button data-filter="wuye">Wuye Abuja</button>
+        <button data-filter="katampe">Kamtape Abuja</button>
+        <button data-filter="kubwa">Kubwa Abuja</button>
+        <button data-filter="completed">Completed</button>
+        <button data-filter="ongoing">Ongoing</button>
+      </div>
+      <div class="search-box">
+        <input type="text" placeholder="Search projects..." id="project-search">
+        <button aria-label="Search">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section class="projects-grid">
+    <div class="container">
+      <div class="grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-location="wuye" data-status="ongoing">
+          <div class="project-media">
+            <img src="wuye.png" alt="wuye project" loading="eager">
+            <div class="project-badge ongoing">Ongoing</div>
+            <div class="project-overlay">
+              <button class="quick-view" data-project="wuye-brochure">Quick View</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Wuye Brochure</h3>
+            <p class="location">Wuye, Abuja</p>
+            <div class="project-meta">
+              <span><i class="fas fa-map-marker-alt"></i> Wuye, Abuja</span>
+              <span><i class="far fa-calendar-alt"></i> 2025</span>
+              <span><i class="fas fa-ruler-combined"></i> 400 sq.ft</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-location="katampe" data-status="ongoing">
+          <div class="project-media">
+            <img src="katampe.png" alt="Ella's Court" loading="eager">
+            <div class="project-badge ongoing">Ongoing</div>
+            <div class="project-overlay">
+              <button class="quick-view" data-project="ellas-court">Quick View</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Ellah's Court</h3>
+            <p class="location">Katampe, Abuja</p>
+            <div class="project-meta">
+              <span><i class="fas fa-map-marker-alt"></i> Katampe, Abuja</span>
+              <span><i class="far fa-calendar-alt"></i> 2024</span>
+              <span><i class="fas fa-ruler-combined"></i> 400 sq.ft</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-location="kubwa" data-status="ongoing">
+          <div class="project-media">
+            <img src="kubwa.jpg" alt="kubwa" loading="eager">
+            <div class="project-badge ongoing">Ongoing</div>
+            <div class="project-overlay">
+              <button class="quick-view" data-project="kubwa-project">Quick View</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Kubwa Project</h3>
+            <p class="location">Kubwa, Abuja</p>
+            <div class="project-meta">
+              <span><i class="fas fa-map-marker-alt"></i> Kubwa, Abuja</span>
+              <span><i class="far fa-calendar-alt"></i> 2024 (Est.)</span>
+              <span><i class="fas fa-ruler-combined"></i> 800 sq.ft</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination">
+        <button class="prev" disabled>Previous</button>
+        <button class="page active">1</button>
+        <button class="page">2</button>
+        <button class="page">3</button>
+        <button class="next">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="project-cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Start Your Dream Home Project</h2>
+        <p>Contact us for a free consultation with our residential design team</p>
+        <div class="cta-buttons">
+          <a href="../contact.html" class="btn btn-primary">Get Started</a>
+          <a href="tel:+2348123456789" class="btn btn-secondary">
+            <i class="fas fa-phone"></i>
+            +234 812 345 6789
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div class="project-modal" id="project-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-container">
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="modal-body">
+          <div class="modal-gallery">
+            <div class="main-image">
+              <img src="" alt="" id="modal-main-image">
+            </div>
+            <div class="thumbnail-container">
+              <!-- Thumbnails will be added here by JavaScript -->
+            </div>
+          </div>
+          <div class="modal-details">
+            <div class="modal-header">
+              <span class="project-status" id="modal-status">Ongoing</span>
+              <h2 id="modal-title">Project Title</h2>
+              <p class="location" id="modal-location"><i class="fas fa-map-marker-alt"></i> Location</p>
+            </div>
+            
+            <div class="project-specs">
+              <div class="spec-item">
+                <i class="far fa-calendar-alt"></i>
+                <div>
+                  <span>Completion Date</span>
+                  <strong id="modal-date">2024</strong>
+                </div>
+              </div>
+              <div class="spec-item">
+                <i class="fas fa-ruler-combined"></i>
+                <div>
+                  <span>Area</span>
+                  <strong id="modal-area">400 sq.ft</strong>
+                </div>
+              </div>
+              <div class="spec-item">
+                <i class="fas fa-home"></i>
+                <div>
+                  <span>Type</span>
+                  <strong id="modal-type">Residential</strong>
+                </div>
+              </div>
+              <div class="spec-item">
+                <i class="fas fa-building"></i>
+                <div>
+                  <span>Units</span>
+                  <strong id="modal-units">5</strong>
+                </div>
+              </div>
+            </div>
+            
+            <div class="project-description">
+              <h3>Project Description</h3>
+              <p id="modal-description">Detailed description of the project will appear here. This will include all the important details about the design, features, and amenities of this residential development.</p>
+            </div>
+            
+            <div class="project-features">
+              <h3>Key Features</h3>
+              <ul id="modal-features">
+                <!-- Features will be added by JavaScript -->
+              </ul>
+            </div>
+            
+            <div class="modal-actions">
+              <a href="../contact.html" class="btn btn-primary">Inquire About This Project</a>
+              <button class="btn btn-outline" id="download-brochure">
+                <i class="fas fa-download"></i> Download Brochure
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <!-- Your existing footer content --><footer class="footer">
+        <div class="container">
+          <div class="footer-grid">
+              <div class="footer-about">
+                  <a href="/" class="footer-logo">
+                      <img src="logo.jpeg" alt="Designs and Shelter Ltd" width="220" height="60">
+                  </a>
+                  <p>Creating innovative spaces that stand the test of time through thoughtful design and meticulous execution.</p>
+                  <div class="footer-social">
+                      <a href="#" aria-label="Facebook"><svg><!-- SVG icon --></svg></a>
+                      <a href="#" aria-label="Instagram"><svg><!-- SVG icon --></svg></a>
+                      <a href="#" aria-label="LinkedIn"><svg><!-- SVG icon --></svg></a>
+                      <a href="#" aria-label="Pinterest"><svg><!-- SVG icon --></svg></a>
+                  </div>
+              </div>
+              
+              <div class="footer-links">
+                  <h3>Quick Links</h3>
+                  <ul>
+                      <li><a href="index.html">Home</a></li>
+                      <li><a href="about.html">About Us</a></li>
+                      <li><a href="projects/">Projects</a></li>
+                      <li><a href="services.html">Services</a></li>
+                      <li><a href="blog.html">Blog</a></li>
+                      <li><a href="contact.html">Contact</a></li>
+                  </ul>
+              </div>
+              
+              <div class="footer-services">
+                  <h3>Our Services</h3>
+                  <ul>
+                      <li><a href="services/architectural-design.html">Architectural Design</a></li>
+                      <li><a href="services/interior-design.html">Interior Design</a></li>
+                      <li><a href="services/space-planning.html">Space Planning</a></li>
+                      <li><a href="services/project-management.html">Project Management</a></li>
+                      <li><a href="services/sustainable-design.html">Sustainable Design</a></li>
+                  </ul>
+              </div>
+              
+              <div class="footer-contact">
+                  <h3>Contact Us</h3>
+                  <address>
+                      <p>
+                          <svg viewBox="0 0 24 24" width="16" height="16">
+                              <path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5s1.1-2.5 2.5-2.5 2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"></path>
+                          </svg>
+                          Suite B17 Discovery Mall Ademola Adetokunbo Crescent, Wuse 2 Abuja.
+                      </p>
+                      <p>
+                          <svg viewBox="0 0 24 24" width="16" height="16">
+                              <path d="M22 16.9v3.1c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2v-3.1c0-.5.2-1 .6-1.3l8-6.2c.4-.3.9-.3 1.3 0l8 6.2c.4.3.6.8.6 1.3zm-1.8 1.7l-7.4-5.7c-.2-.1-.4-.1-.6 0l-7.4 5.7c-.1.1-.2.2-.2.4v1.9c0 .3.2.5.5.5h16c.3 0 .5-.2.5-.5v-1.9c0-.2-.1-.3-.2-.4z"></path>
+                          </svg>
+                          info@designandshelter.com
+                      </p>
+                      <p>
+                          <svg viewBox="0 0 24 24" width="16" height="16">
+                              <path d="M20 15.5c-1.2 0-2.5-.2-3.6-.6-.3-.1-.7 0-1 .2l-2.2 2.2c-2.8-1.5-5.2-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1-.3-1.1-.5-2.4-.5-3.6 0-.5-.5-1-1-1H4c-.5 0-1 .5-1 1 0 9.4 7.6 17 17 17 .5 0 1-.5 1-1v-3.5c0-.5-.5-1-1-1z"></path>
+                          </svg>
+                          +2348180004297 
+                      </p>
+                  </address>
+              </div>
+          </div>
+          
+          <div class="footer-bottom">
+              <div class="copyright">
+                  &copy; 2025 Designs and Shelter Ltd. All rights reserved.
+              </div>
+              <div class="legal-links">
+                  <a href="privacy.html">Privacy Policy</a>
+                  <a href="terms.html">Terms of Service</a>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+
+  </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+  <script>
+    // Enhanced projects.js with quick view functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      // Project data for quick view modal
+      const projects = {
+        'wuye-brochure': {
+          title: 'Wuye Brochure',
+          location: 'Wuye, Abuja',
+          status: 'Ongoing',
+          date: '2025',
+          area: '400 sq.ft',
+          type: 'Luxury Apartments',
+          units: '12 Units',
+          description: 'A premium residential development in the heart of Wuye, Abuja, offering modern luxury living with state-of-the-art amenities and elegant designs that redefine urban living.',
+          features: [
+            'Modern architectural design',
+            '24/7 security surveillance',
+            'Swimming pool and fitness center',
+            'Landscaped gardens',
+            'Smart home features',
+            'Underground parking'
+          ],
+          images: ['wuye.png', 'wuye-2.jpg', 'wuye-3.jpg'] // assuming these images exist
+        },
+        'ellas-court': {
+          title: 'Ellah\'s Court',
+          location: 'Katampe, Abuja',
+          status: 'Ongoing',
+          date: '2024',
+          area: '400 sq.ft',
+          type: 'Executive Duplexes',
+          units: '8 Units',
+          description: 'Exclusive gated community of luxury duplexes in the prestigious Katampe district, featuring contemporary designs with traditional Nigerian architectural influences.',
+          features: [
+            'Spacious 4 bedroom with a BQ',
+            'Private gardens',
+            'Community clubhouse',
+            'Children\'s play area',
+            'Backup power supply',
+            'High-quality finishing'
+          ],
+          images: ['katampe.png', 'katampe-2.jpg', 'katampe-3.jpg']
+        },
+        'kubwa-project': {
+          title: 'Kubwa Project',
+          location: 'Kubwa, Abuja',
+          status: 'Ongoing',
+          date: '2024 (Est.)',
+          area: '8,000 sq.ft',
+          type: 'Mixed Development',
+          units: 'Commercial & Residential',
+          description: 'A mixed-use development in Kubwa comprising luxury apartments and retail spaces, designed to create a vibrant community hub with all amenities within walking distance.',
+          features: [
+            'Retail spaces on ground floor',
+            'Luxury apartments above',
+            'Central courtyard',
+            'Elevator access',
+            '24/7 power supply',
+            'Proximity to major transport links'
+          ],
+          images: ['kubwa.jpg', 'kubwa-2.jpg', 'kubwa-3.jpg']
+        }
+      };
+
+      // Quick view modal functionality
+      const quickViewButtons = document.querySelectorAll('.quick-view');
+      const modal = document.getElementById('project-modal');
+      const modalClose = document.querySelector('.modal-close');
+      const modalOverlay = document.querySelector('.modal-overlay');
+
+      quickViewButtons.forEach(button => {
+        button.addEventListener('click', function() {
+          const projectId = this.getAttribute('data-project');
+          const project = projects[projectId];
+          
+          if (project) {
+            // Populate modal content
+            document.getElementById('modal-title').textContent = project.title;
+            document.getElementById('modal-location').innerHTML = `<i class="fas fa-map-marker-alt"></i> ${project.location}`;
+            document.getElementById('modal-status').textContent = project.status;
+            document.getElementById('modal-date').textContent = project.date;
+            document.getElementById('modal-area').textContent = project.area;
+            document.getElementById('modal-type').textContent = project.type;
+            document.getElementById('modal-units').textContent = project.units;
+            document.getElementById('modal-description').textContent = project.description;
+            
+            // Set main image
+            document.getElementById('modal-main-image').src = project.images[0];
+            document.getElementById('modal-main-image').alt = project.title;
+            
+            // Populate features
+            const featuresList = document.getElementById('modal-features');
+            featuresList.innerHTML = '';
+            project.features.forEach(feature => {
+              const li = document.createElement('li');
+              li.textContent = feature;
+              featuresList.appendChild(li);
+            });
+            
+            // Populate thumbnails
+            const thumbnailContainer = document.querySelector('.thumbnail-container');
+            thumbnailContainer.innerHTML = '';
+            project.images.forEach((image, index) => {
+              const thumb = document.createElement('img');
+              thumb.src = image;
+              thumb.alt = `${project.title} - ${index + 1}`;
+              thumb.classList.add('thumbnail');
+              thumb.addEventListener('click', () => {
+                document.getElementById('modal-main-image').src = image;
+              });
+              thumbnailContainer.appendChild(thumb);
+            });
+            
+            // Set download button
+            document.getElementById('download-brochure').onclick = function() {
+              alert(`Downloading brochure for ${project.title}`);
+              // In a real implementation, this would link to a PDF download
+            };
+            
+            // Show modal
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+          }
+        });
+      });
+
+      // Close modal
+      function closeModal() {
+        modal.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      }
+
+      modalClose.addEventListener('click', closeModal);
+      modalOverlay.addEventListener('click', closeModal);
+
+      // Close modal with ESC key
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal.classList.contains('active')) {
+          closeModal();
+        }
+      });
+
+      // Filter functionality
+      const filterButtons = document.querySelectorAll('.filter-buttons button');
+      
+      filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+          // Remove active class from all buttons
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          // Add active class to clicked button
+          this.classList.add('active');
+          
+          const filterValue = this.getAttribute('data-filter');
+          const projectCards = document.querySelectorAll('.project-card');
+          
+          projectCards.forEach(card => {
+            if (filterValue === 'all' || 
+                card.getAttribute('data-location') === filterValue || 
+                card.getAttribute('data-status') === filterValue) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+    // In your modal opening code:
+function adjustModalHeight() {
+  const modal = document.getElementById('project-modal');
+  const headerHeight = document.querySelector('.modal-header').offsetHeight;
+  const actionsHeight = document.querySelector('.modal-actions').offsetHeight;
+  const viewportHeight = window.innerHeight;
+  
+  const maxBodyHeight = viewportHeight - headerHeight - actionsHeight - 100; // 100px buffer
+  document.querySelector('.modal-body').style.maxHeight = `${maxBodyHeight}px`;
+}
+
+// Call this when opening modal:
+adjustModalHeight();
+window.addEventListener('resize', adjustModalHeight);
+  </script>
+</body>
+</html>

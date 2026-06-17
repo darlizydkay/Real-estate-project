@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<!-- Same head as index.html -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Designs and Shelter Ltd | Award-Winning Architecture Firm</title>
+<meta name="description" content="Innovative architectural designs blending functionality with aesthetic excellence. Transforming spaces since 2010.">
+
+<!-- Preload critical resources -->
+<link rel="preload" href="main.css" as="style">
+<link rel="preload" href="main.js" as="script">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="main.css">
+
+<!-- Favicon -->
+<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+
+<!-- Social Media Meta Tags -->
+<meta property="og:title" content="Designs and Shelter Ltd | Modern Architecture">
+<meta property="og:description" content="Innovative architectural designs blending functionality with aesthetic excellence.">
+<meta property="og:image" content="https://designandshelter.com/assets/images/social-preview.jpg">
+<meta property="og:url" content="https://designandshelter.com">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <!-- Same header as index.html -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="/" class="logo">
+                    <img src="logo.jpeg" alt="Designs and Shelter Ltd" width="220" height="60">
+                </a>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="/" class="active">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li class="dropdown">
+                                <li><a href="projects.html">Projects </a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-icon"></span>
+                    </button>
+                    <button class="menu-toggle" aria-label="Toggle mobile menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear about your project and discuss how we can bring your vision to life.</p>
+        </div>
+    </section>
+    
+    <!-- Contact Sections -->
+    <section class="contact-sections">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="project">Project Type</label>
+                            <select id="project" name="project">
+                                <option value="">Select project type</option>
+                                <option value="residential">Residential</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="hospitality">Hospitality</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg><!-- Location icon --></svg>
+                        </div>
+                        <div class="info-content">
+                            <h3>Visit Us</h3>
+                            <address>
+                                123 Design Avenue<br>
+                                Victoria Island<br>
+                                Lagos, Nigeria
+                            </address>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg><!-- Phone icon --></svg>
+                        </div>
+                        <div class="info-content">
+                            <h3>Call Us</h3>
+                            <p>
+                                <a href="tel:+2348123456789">+234 812 345 6789</a><br>
+                                <a href="tel:+2348098765432">+234 809 876 5432</a>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg><!-- Email icon --></svg>
+                        </div>
+                        <div class="info-content">
+                            <h3>Email Us</h3>
+                            <p>
+                                <a href="mailto:info@designandshelter.com">info@designandshelter.com</a><br>
+                                <a href="mailto:projects@designandshelter.com">projects@designandshelter.com</a>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg><!-- Hours icon --></svg>
+                        </div>
+                        <div class="info-content">
+                            <h3>Working Hours</h3>
+                            <p>
+                                Monday - Friday: 8am - 6pm<br>
+                                Saturday: 10am - 4pm<br>
+                                Sunday: Closed
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Our Location</h2>
+            <div class="map-container">
+                <!-- Embedded Google Map -->
+                <iframe src="https://maps.app.goo.gl/9Ui4nh66VFv8S2Uv5" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="eager"></iframe>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="/" class="footer-logo">
+                        <img src="logo.jpeg" alt="Designs and Shelter Ltd" width="220" height="60">
+                    </a>
+                    <p>Creating innovative spaces that stand the test of time through thoughtful design and meticulous execution.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><svg><!-- SVG icon --></svg></a>
+                        <a href="#" aria-label="Instagram"><svg><!-- SVG icon --></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg><!-- SVG icon --></svg></a>
+                        <a href="#" aria-label="Pinterest"><svg><!-- SVG icon --></svg></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="services/architectural-design.html">Architectural Design</a></li>
+                        <li><a href="services/interior-design.html">Interior Design</a></li>
+                        <li><a href="services/space-planning.html">Space Planning</a></li>
+                        <li><a href="services/project-management.html">Project Management</a></li>
+                        <li><a href="services/sustainable-design.html">Sustainable Design</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <address>
+                        <p>
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5s1.1-2.5 2.5-2.5 2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"></path>
+                            </svg>
+                            Suite B17 Discovery Mall Ademola Adetokunbo Crescent, Wuse 2 Abuja.
+                        </p>
+                        <p>
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M22 16.9v3.1c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2v-3.1c0-.5.2-1 .6-1.3l8-6.2c.4-.3.9-.3 1.3 0l8 6.2c.4.3.6.8.6 1.3zm-1.8 1.7l-7.4-5.7c-.2-.1-.4-.1-.6 0l-7.4 5.7c-.1.1-.2.2-.2.4v1.9c0 .3.2.5.5.5h16c.3 0 .5-.2.5-.5v-1.9c0-.2-.1-.3-.2-.4z"></path>
+                            </svg>
+                            info@designandshelter.com
+                        </p>
+                        <p>
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M20 15.5c-1.2 0-2.5-.2-3.6-.6-.3-.1-.7 0-1 .2l-2.2 2.2c-2.8-1.5-5.2-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1-.3-1.1-.5-2.4-.5-3.6 0-.5-.5-1-1-1H4c-.5 0-1 .5-1 1 0 9.4 7.6 17 17 17 .5 0 1-.5 1-1v-3.5c0-.5-.5-1-1-1z"></path>
+                            </svg>
+                            +2348180004297 , +234704740054
+
+                        </p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2025 Designs and Shelter Ltd. All rights reserved.
+                </div>
+                <div class="legal-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Same footer as index.html -->
+</body>
+</html>
